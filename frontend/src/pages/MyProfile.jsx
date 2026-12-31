@@ -2,7 +2,7 @@
 const MyProfile = () => {
   return (
     <div>
-      
+      mero profile
     </div>
   )
 }
